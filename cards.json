@@ -1,0 +1,29 @@
+{
+  "_note": "Sample reward structures compiled Nov 2026 from public issuer pages and review sites. Rates and caps change often - verify on the issuer's site before applying. Sign-up bonuses, first-year fee waivers and Preferred Rewards boosts are intentionally excluded.",
+  "categories": ["groceries", "dining", "gas", "travel", "streaming", "drugstore", "online_shopping", "other"],
+  "cards": [
+    {"id": "citi_double_cash", "name": "Citi Double Cash", "issuer": "Citi", "annual_fee": 0, "base_rate": 0.02, "bonuses": []},
+    {"id": "wf_active_cash", "name": "Wells Fargo Active Cash", "issuer": "Wells Fargo", "annual_fee": 0, "base_rate": 0.02, "bonuses": []},
+    {"id": "amex_bcp", "name": "Amex Blue Cash Preferred", "issuer": "American Express", "annual_fee": 95, "base_rate": 0.01,
+     "bonuses": [
+       {"categories": ["groceries"], "rate": 0.06, "annual_cap": 6000},
+       {"categories": ["streaming"], "rate": 0.06},
+       {"categories": ["gas"], "rate": 0.03}]},
+    {"id": "amex_bce", "name": "Amex Blue Cash Everyday", "issuer": "American Express", "annual_fee": 0, "base_rate": 0.01,
+     "bonuses": [
+       {"categories": ["groceries"], "rate": 0.03, "annual_cap": 6000},
+       {"categories": ["gas"], "rate": 0.03, "annual_cap": 6000},
+       {"categories": ["online_shopping"], "rate": 0.03, "annual_cap": 6000}]},
+    {"id": "chase_cfu", "name": "Chase Freedom Unlimited", "issuer": "Chase", "annual_fee": 0, "base_rate": 0.015,
+     "bonuses": [{"categories": ["dining", "drugstore"], "rate": 0.03}]},
+    {"id": "capone_savor", "name": "Capital One Savor", "issuer": "Capital One", "annual_fee": 0, "base_rate": 0.01,
+     "bonuses": [{"categories": ["dining", "groceries", "streaming"], "rate": 0.03}]},
+    {"id": "citi_custom_cash", "name": "Citi Custom Cash", "issuer": "Citi", "annual_fee": 0, "base_rate": 0.01,
+     "bonuses": [{"categories": ["groceries", "dining", "gas", "travel", "streaming", "drugstore"], "rate": 0.05, "annual_cap": 6000, "choose_one": true}]},
+    {"id": "bofa_custom", "name": "Bank of America Customized Cash", "issuer": "Bank of America", "annual_fee": 0, "base_rate": 0.01,
+     "bonuses": [
+       {"categories": ["gas", "online_shopping", "dining", "travel", "drugstore"], "rate": 0.03, "choose_one": true, "cap_group": "combined"},
+       {"categories": ["groceries"], "rate": 0.02, "cap_group": "combined"}],
+     "cap_groups": {"combined": 10000}}
+  ]
+}
