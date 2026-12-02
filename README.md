@@ -4,6 +4,8 @@
 
 Most people either carry one flat 2% card and leave money on the table, or collect cards and still use the wrong one at checkout. This project treats card selection as what it really is: a **constrained optimization problem**. You enter your monthly spending, how many cards you're willing to carry, and how much you value simplicity. The app returns the best wallet, which card to use for each category, and how much each additional card is actually worth.
 
+> **Update:** this project is being rebuilt as **Rewards Advisor** in [`rrvelmineti/ai-portfolio`](https://github.com/rrvelmineti/ai-portfolio/tree/main/products/rewards-advisor): a tested rules engine for 25 cards with a source URL and date for every term, then an AI advisor. This repository stays as the original wallet optimiser.
+
 > Built as a decision-science portfolio project, developed with AI assistance using a requirements-first approach. See [How I built this with AI](docs/ai_development_process.md).
 
 ## Sample result
@@ -71,7 +73,7 @@ There's a full write-up in [docs/decision_log.md](docs/decision_log.md). In shor
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
-pytest -q
+python -m pytest -q
 ```
 
 ## Project structure
